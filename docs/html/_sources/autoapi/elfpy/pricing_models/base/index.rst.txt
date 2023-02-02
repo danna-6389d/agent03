@@ -217,30 +217,6 @@ Classes
       ..
           !! processed by numpydoc !!
 
-   .. py:method:: _calc_k_const(market_state: elfpy.types.MarketState, time_remaining: elfpy.types.StretchedTime) -> decimal.Decimal
-      :abstractmethod:
-
-      
-      Returns the 'k' constant variable for trade mathematics
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
    .. py:method:: calc_bond_reserves(target_apr: float, share_reserves: float, time_remaining: elfpy.types.StretchedTime, init_share_price: float = 1, share_price: float = 1)
 
       
@@ -414,44 +390,6 @@ Classes
 
       :returns: The spot price of principal tokens.
       :rtype: float
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
-   .. py:method:: _calc_spot_price_from_reserves_high_precision(market_state: elfpy.types.MarketState, time_remaining: elfpy.types.StretchedTime) -> decimal.Decimal
-
-      
-      Calculates the spot price of base in terms of bonds. This variant returns
-      the result in a high precision format.
-
-      The spot price is defined as:
-
-      .. math::
-          \begin{align}
-          p = (\frac{2y + cz}{\mu z})^{-\tau}
-          \end{align}
-
-      :param market_state: The reserves and share prices of the pool.
-      :type market_state: MarketState
-      :param time_remaining: The time remaining for the asset (incorporates time stretch).
-      :type time_remaining: StretchedTime
-
-      :returns: The spot price of principal tokens.
-      :rtype: Decimal
 
 
 

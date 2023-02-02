@@ -33,6 +33,7 @@ Subpackages
    :titlesonly:
    :maxdepth: 3
 
+   policies/index.rst
    pricing_models/index.rst
    utils/index.rst
 

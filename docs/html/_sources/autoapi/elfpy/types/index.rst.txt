@@ -323,29 +323,6 @@ Attributes
       ..
           !! processed by numpydoc !!
 
-   .. py:method:: __str__()
-
-      
-      Return str(self).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
 
 .. py:class:: MarketAction
 
@@ -389,29 +366,6 @@ Attributes
       :value: 0
 
       
-
-   .. py:method:: __str__()
-
-      
-      Return a description of the Action
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
 
 
 .. py:class:: MarketDeltas
@@ -471,35 +425,6 @@ Attributes
       :value: 0
 
       
-
-   .. py:method:: __getitem__(key)
-
-
-   .. py:method:: __setitem__(key, value)
-
-
-   .. py:method:: __str__()
-
-      
-      Return str(self).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
 
 
 .. py:class:: MarketState
@@ -577,29 +502,6 @@ Attributes
 
       
       Applies a delta to the market state.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
-   .. py:method:: __str__()
-
-      
-      Return str(self).
 
 
 
@@ -824,29 +726,6 @@ Attributes
 
       
 
-   .. py:method:: __post_init__()
-
-      
-      init_share_price is a function of other random variables
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
 
 .. py:class:: SimulationState
 
@@ -1009,52 +888,6 @@ Attributes
 
       :param agent: An instantiated Agent object
       :type agent: Agent
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
-   .. py:method:: __getitem__(key)
-
-      
-      Get object attribute referenced by `key`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
-   .. py:method:: __setitem__(key, value)
-
-      
-      Set object attribute referenced by `key` to `value`
-
 
 
 

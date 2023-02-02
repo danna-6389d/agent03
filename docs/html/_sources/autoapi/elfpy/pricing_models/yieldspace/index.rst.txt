@@ -292,34 +292,4 @@ Classes
       ..
           !! processed by numpydoc !!
 
-   .. py:method:: _calc_k_const(market_state: elfpy.types.MarketState, time_remaining: elfpy.types.StretchedTime) -> decimal.Decimal
-
-      
-      Returns the 'k' constant variable for trade mathematics
-
-      :param market_state: The state of the AMM
-      :type market_state: MarketState
-      :param time_remaining: Amount of time that remains in the current market
-      :type time_remaining: StretchedTime
-
-      :returns: 'k' constant used for trade mathematics, calculated from the provided parameters
-      :rtype: Decimal
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
 

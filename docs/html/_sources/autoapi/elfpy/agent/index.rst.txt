@@ -279,58 +279,6 @@ Classes
       ..
           !! processed by numpydoc !!
 
-   .. py:method:: _update_longs(longs: Iterable[tuple[float, elfpy.wallet.Long]]) -> None
-
-      
-      Helper internal function that updates the data about Longs contained in the Agent's Wallet object
-
-      :param shorts: A list (or other Iterable type) of tuples that contain a Long object
-                     and its market-relative mint time
-      :type shorts: Iterable[tuple[float, Short]]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
-   .. py:method:: _update_shorts(shorts: Iterable[tuple[float, elfpy.wallet.Short]]) -> None
-
-      
-      Helper internal function that updates the data about Shortscontained in the Agent's Wallet object
-
-      :param shorts: A list (or other Iterable type) of tuples that contain a Short object
-                     and its market-relative mint time
-      :type shorts: Iterable[tuple[float, Short]]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
    .. py:method:: get_liquidation_trades(market: elfpy.markets.Market) -> list[elfpy.types.MarketAction]
 
       

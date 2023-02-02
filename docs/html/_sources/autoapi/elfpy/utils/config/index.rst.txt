@@ -98,12 +98,6 @@ Functions
 
       
 
-   .. py:method:: __getitem__(key)
-
-
-   .. py:method:: __setitem__(key, value)
-
-
 
 .. py:class:: AMMConfig
 
@@ -156,12 +150,6 @@ Functions
       :type: float
 
       
-
-   .. py:method:: __getitem__(key)
-
-
-   .. py:method:: __setitem__(key, value)
-
 
 
 .. py:class:: SimulatorConfig
@@ -246,15 +234,6 @@ Functions
 
       
 
-   .. py:method:: __post_init__()
-
-
-   .. py:method:: __getitem__(key)
-
-
-   .. py:method:: __setitem__(key, value)
-
-
 
 .. py:class:: Config
 
@@ -292,9 +271,6 @@ Functions
       :type: SimulatorConfig
 
       
-
-   .. py:method:: __getitem__(key)
-
 
 
 .. py:function:: setup_vault_apr(config: Config)

@@ -55,29 +55,6 @@ Classes
 
       
 
-   .. py:method:: __str__()
-
-      
-      Return str(self).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
-
 
 .. py:class:: Short
 
@@ -114,29 +91,6 @@ Classes
       :type: float
 
       
-
-   .. py:method:: __str__()
-
-      
-      Return str(self).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
 
 
 .. py:class:: Wallet
@@ -179,7 +133,7 @@ Classes
       
       The wallet's current state of public variables
 
-      .. todo:: TODO: Set this up as a dataclass instead of a dict, which then needs to be converted when adding to the state
+      .. todo:: TODO: Set this up as a dataclass instead of a dict & convert when adding to the state
 
 
 
@@ -230,34 +184,5 @@ Classes
       :value: 0
 
       
-
-   .. py:method:: __getitem__(key: str) -> Any
-
-
-   .. py:method:: __setitem__(key: str, value: Any) -> None
-
-
-   .. py:method:: __str__() -> str
-
-      
-      Return str(self).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      ..
-          !! processed by numpydoc !!
 
 
