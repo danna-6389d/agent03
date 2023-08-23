@@ -15,6 +15,4 @@ def plot_fixed_rate(data, axes):
     axes.set_xlabel("block timestamp")
     axes.set_ylabel("rate (%)")
     axes.set_title("Fixed rate")
-    # make this work: col_names.replace("_pnl","")
-    # plt.legend([col_names.replace("_pnl","") for col_names in col_names])
     return plt.gcf()
