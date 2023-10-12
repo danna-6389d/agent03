@@ -13,9 +13,11 @@
 # pylint: disable=no-else-return
 from __future__ import annotations
 
+
 from web3.types import ABIEvent
 
 from web3.types import ABIEventParams
+
 
 Approval = ABIEvent(
     anonymous=False,
