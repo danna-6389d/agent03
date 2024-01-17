@@ -335,8 +335,8 @@ class IERC4626HyperdriveCollectGovernanceFeeContractFunction(ContractFunction):
 class IERC4626HyperdriveGetCheckpointContractFunction(ContractFunction):
     """ContractFunction for the getCheckpoint method."""
 
-    def __call__(self, checkpointId: int) -> IERC4626HyperdriveGetCheckpointContractFunction:  # type: ignore
-        clone = super().__call__(dataclass_to_tuple(checkpointId))
+    def __call__(self, checkpointTime: int) -> IERC4626HyperdriveGetCheckpointContractFunction:  # type: ignore
+        clone = super().__call__(dataclass_to_tuple(checkpointTime))
         self.kwargs = clone.kwargs
         self.args = clone.args
         return self
@@ -553,33 +553,6 @@ class IERC4626HyperdriveIsApprovedForAllContractFunction(ContractFunction):
 
     def __call__(self, owner: str, spender: str) -> IERC4626HyperdriveIsApprovedForAllContractFunction:  # type: ignore
         clone = super().__call__(dataclass_to_tuple(owner), dataclass_to_tuple(spender))
-        self.kwargs = clone.kwargs
-        self.args = clone.args
-        return self
-
-    def call(
-        self,
-        transaction: TxParams | None = None,
-        block_identifier: BlockIdentifier = "latest",
-        state_override: CallOverride | None = None,
-        ccip_read_enabled: bool | None = None,
-    ) -> bool:
-        """returns bool."""
-        # Define the expected return types from the smart contract call
-
-        return_types = bool
-
-        # Call the function
-
-        raw_values = super().call(transaction, block_identifier, state_override, ccip_read_enabled)
-        return cast(bool, rename_returned_types(structs, return_types, raw_values))
-
-
-class IERC4626HyperdriveIsSweepableContractFunction(ContractFunction):
-    """ContractFunction for the isSweepable method."""
-
-    def __call__(self, target: str) -> IERC4626HyperdriveIsSweepableContractFunction:  # type: ignore
-        clone = super().__call__(dataclass_to_tuple(target))
         self.kwargs = clone.kwargs
         self.args = clone.args
         return self
@@ -1149,6 +1122,60 @@ class IERC4626HyperdriveTarget1ContractFunction(ContractFunction):
         return cast(str, rename_returned_types(structs, return_types, raw_values))
 
 
+class IERC4626HyperdriveTarget2ContractFunction(ContractFunction):
+    """ContractFunction for the target2 method."""
+
+    def __call__(self) -> IERC4626HyperdriveTarget2ContractFunction:  # type: ignore
+        clone = super().__call__()
+        self.kwargs = clone.kwargs
+        self.args = clone.args
+        return self
+
+    def call(
+        self,
+        transaction: TxParams | None = None,
+        block_identifier: BlockIdentifier = "latest",
+        state_override: CallOverride | None = None,
+        ccip_read_enabled: bool | None = None,
+    ) -> str:
+        """returns str."""
+        # Define the expected return types from the smart contract call
+
+        return_types = str
+
+        # Call the function
+
+        raw_values = super().call(transaction, block_identifier, state_override, ccip_read_enabled)
+        return cast(str, rename_returned_types(structs, return_types, raw_values))
+
+
+class IERC4626HyperdriveTarget3ContractFunction(ContractFunction):
+    """ContractFunction for the target3 method."""
+
+    def __call__(self) -> IERC4626HyperdriveTarget3ContractFunction:  # type: ignore
+        clone = super().__call__()
+        self.kwargs = clone.kwargs
+        self.args = clone.args
+        return self
+
+    def call(
+        self,
+        transaction: TxParams | None = None,
+        block_identifier: BlockIdentifier = "latest",
+        state_override: CallOverride | None = None,
+        ccip_read_enabled: bool | None = None,
+    ) -> str:
+        """returns str."""
+        # Define the expected return types from the smart contract call
+
+        return_types = str
+
+        # Call the function
+
+        raw_values = super().call(transaction, block_identifier, state_override, ccip_read_enabled)
+        return cast(str, rename_returned_types(structs, return_types, raw_values))
+
+
 class IERC4626HyperdriveTotalSupplyContractFunction(ContractFunction):
     """ContractFunction for the totalSupply method."""
 
@@ -1269,8 +1296,6 @@ class IERC4626HyperdriveContractFunctions(ContractFunctions):
 
     isApprovedForAll: IERC4626HyperdriveIsApprovedForAllContractFunction
 
-    isSweepable: IERC4626HyperdriveIsSweepableContractFunction
-
     load: IERC4626HyperdriveLoadContractFunction
 
     name: IERC4626HyperdriveNameContractFunction
@@ -1310,6 +1335,10 @@ class IERC4626HyperdriveContractFunctions(ContractFunctions):
     target0: IERC4626HyperdriveTarget0ContractFunction
 
     target1: IERC4626HyperdriveTarget1ContractFunction
+
+    target2: IERC4626HyperdriveTarget2ContractFunction
+
+    target3: IERC4626HyperdriveTarget3ContractFunction
 
     totalSupply: IERC4626HyperdriveTotalSupplyContractFunction
 
@@ -1477,14 +1506,6 @@ class IERC4626HyperdriveContractFunctions(ContractFunctions):
             decode_tuples=decode_tuples,
             function_identifier="isApprovedForAll",
         )
-        self.isSweepable = IERC4626HyperdriveIsSweepableContractFunction.factory(
-            "isSweepable",
-            w3=w3,
-            contract_abi=abi,
-            address=address,
-            decode_tuples=decode_tuples,
-            function_identifier="isSweepable",
-        )
         self.load = IERC4626HyperdriveLoadContractFunction.factory(
             "load",
             w3=w3,
@@ -1644,6 +1665,22 @@ class IERC4626HyperdriveContractFunctions(ContractFunctions):
             address=address,
             decode_tuples=decode_tuples,
             function_identifier="target1",
+        )
+        self.target2 = IERC4626HyperdriveTarget2ContractFunction.factory(
+            "target2",
+            w3=w3,
+            contract_abi=abi,
+            address=address,
+            decode_tuples=decode_tuples,
+            function_identifier="target2",
+        )
+        self.target3 = IERC4626HyperdriveTarget3ContractFunction.factory(
+            "target3",
+            w3=w3,
+            contract_abi=abi,
+            address=address,
+            decode_tuples=decode_tuples,
+            function_identifier="target3",
         )
         self.totalSupply = IERC4626HyperdriveTotalSupplyContractFunction.factory(
             "totalSupply",
@@ -2912,7 +2949,7 @@ ierc4626hyperdrive_abi: ABI = cast(
         {
             "type": "function",
             "name": "getCheckpoint",
-            "inputs": [{"name": "_checkpointId", "type": "uint256", "internalType": "uint256"}],
+            "inputs": [{"name": "_checkpointTime", "type": "uint256", "internalType": "uint256"}],
             "outputs": [
                 {
                     "name": "",
@@ -2942,15 +2979,16 @@ ierc4626hyperdrive_abi: ABI = cast(
                     "components": [
                         {"name": "shareReserves", "type": "uint128", "internalType": "uint128"},
                         {"name": "bondReserves", "type": "uint128", "internalType": "uint128"},
-                        {"name": "shareAdjustment", "type": "int128", "internalType": "int128"},
-                        {"name": "zombieShareReserves", "type": "uint128", "internalType": "uint128"},
                         {"name": "longExposure", "type": "uint128", "internalType": "uint128"},
                         {"name": "longsOutstanding", "type": "uint128", "internalType": "uint128"},
+                        {"name": "shareAdjustment", "type": "int128", "internalType": "int128"},
                         {"name": "shortsOutstanding", "type": "uint128", "internalType": "uint128"},
                         {"name": "longAverageMaturityTime", "type": "uint128", "internalType": "uint128"},
                         {"name": "shortAverageMaturityTime", "type": "uint128", "internalType": "uint128"},
                         {"name": "isInitialized", "type": "bool", "internalType": "bool"},
                         {"name": "isPaused", "type": "bool", "internalType": "bool"},
+                        {"name": "zombieBaseProceeds", "type": "uint112", "internalType": "uint112"},
+                        {"name": "zombieShareReserves", "type": "uint128", "internalType": "uint128"},
                     ],
                 }
             ],
@@ -3005,6 +3043,7 @@ ierc4626hyperdrive_abi: ABI = cast(
                     "components": [
                         {"name": "shareReserves", "type": "uint256", "internalType": "uint256"},
                         {"name": "shareAdjustment", "type": "int256", "internalType": "int256"},
+                        {"name": "zombieBaseProceeds", "type": "uint256", "internalType": "uint256"},
                         {"name": "zombieShareReserves", "type": "uint256", "internalType": "uint256"},
                         {"name": "bondReserves", "type": "uint256", "internalType": "uint256"},
                         {"name": "lpTotalSupply", "type": "uint256", "internalType": "uint256"},
@@ -3073,13 +3112,6 @@ ierc4626hyperdrive_abi: ABI = cast(
                 {"name": "owner", "type": "address", "internalType": "address"},
                 {"name": "spender", "type": "address", "internalType": "address"},
             ],
-            "outputs": [{"name": "", "type": "bool", "internalType": "bool"}],
-            "stateMutability": "view",
-        },
-        {
-            "type": "function",
-            "name": "isSweepable",
-            "inputs": [{"name": "_target", "type": "address", "internalType": "address"}],
             "outputs": [{"name": "", "type": "bool", "internalType": "bool"}],
             "stateMutability": "view",
         },
@@ -3318,6 +3350,20 @@ ierc4626hyperdrive_abi: ABI = cast(
         },
         {
             "type": "function",
+            "name": "target2",
+            "inputs": [],
+            "outputs": [{"name": "", "type": "address", "internalType": "address"}],
+            "stateMutability": "view",
+        },
+        {
+            "type": "function",
+            "name": "target3",
+            "inputs": [],
+            "outputs": [{"name": "", "type": "address", "internalType": "address"}],
+            "stateMutability": "view",
+        },
+        {
+            "type": "function",
             "name": "totalSupply",
             "inputs": [{"name": "id", "type": "uint256", "internalType": "uint256"}],
             "outputs": [{"name": "", "type": "uint256", "internalType": "uint256"}],
@@ -3503,7 +3549,6 @@ ierc4626hyperdrive_abi: ABI = cast(
             "anonymous": False,
         },
         {"type": "error", "name": "AlreadyClosed", "inputs": []},
-        {"type": "error", "name": "ApprovalFailed", "inputs": []},
         {"type": "error", "name": "BatchInputLengthMismatch", "inputs": []},
         {"type": "error", "name": "BelowMinimumContribution", "inputs": []},
         {"type": "error", "name": "BelowMinimumShareReserves", "inputs": []},
@@ -3568,12 +3613,14 @@ ierc4626hyperdrive_abi: ABI = cast(
         {"type": "error", "name": "RestrictedZeroAddress", "inputs": []},
         {"type": "error", "name": "ReturnData", "inputs": [{"name": "data", "type": "bytes", "internalType": "bytes"}]},
         {"type": "error", "name": "ShareReservesDeltaExceedsBondReservesDelta", "inputs": []},
+        {"type": "error", "name": "SweepFailed", "inputs": []},
         {"type": "error", "name": "TransferFailed", "inputs": []},
         {"type": "error", "name": "Unauthorized", "inputs": []},
         {"type": "error", "name": "UnexpectedAssetId", "inputs": []},
         {"type": "error", "name": "UnexpectedSender", "inputs": []},
         {"type": "error", "name": "UnexpectedSuccess", "inputs": []},
         {"type": "error", "name": "UnsafeCastToInt128", "inputs": []},
+        {"type": "error", "name": "UnsafeCastToUint112", "inputs": []},
         {"type": "error", "name": "UnsafeCastToUint128", "inputs": []},
         {"type": "error", "name": "UnsupportedToken", "inputs": []},
         {"type": "error", "name": "ZeroLpTotalSupply", "inputs": []},
