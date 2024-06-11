@@ -3,7 +3,7 @@
 import pytest
 
 from agent0.core.hyperdrive.interactive import LocalChain
-from agent0.ethpy.base import retry_call
+from agent0.utils import retry_call
 
 
 @pytest.mark.anvil
